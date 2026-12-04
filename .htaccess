@@ -1,0 +1,9 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(?:app|database|storage)(?:/|$) - [F,NC,L]
+    RewriteCond %{REQUEST_URI} ^(.*/)tariffs/?$
+    RewriteRule ^tariffs/?$ %1public/tariffs [R=302,L]
+</IfModule>

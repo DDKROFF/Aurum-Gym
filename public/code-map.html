@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Где находится код сайта</title>
+    <style>
+        body { max-width: 900px; margin: 36px auto; padding: 0 20px; font: 16px/1.55 Arial, sans-serif; color: #222; }
+        h1, h2 { line-height: 1.2; }
+        section { margin: 28px 0; }
+        code, pre { background: #f3f1ed; }
+        code { padding: 2px 5px; }
+        pre { overflow-x: auto; padding: 16px; }
+        .note { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>Где находится код сайта</h1>
+    <p>HTML-разметка страниц хранится в PHP-шаблонах: HTML и PHP-код в них смешаны. Основные стили собраны в одном CSS-файле.</p>
+
+    <section>
+        <h2>Стили и ресурсы</h2>
+        <ul>
+            <li>Все CSS-стили: <code>public\assets\css\style.css</code></li>
+            <li>JavaScript и интерактивность: <code>public\assets\js\app.js</code></li>
+            <li>Изображения: <code>public\assets\img\</code></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Общий HTML-каркас</h2>
+        <ul>
+            <li>Основная обёртка страниц, подключение CSS и JS: <code>app\views\layouts\main.php</code></li>
+            <li>Макет квитанции для печати: <code>app\views\layouts\print.php</code></li>
+            <li>Шапка и главное меню: <code>app\views\partials\header.php</code></li>
+            <li>Подвал: <code>app\views\partials\footer.php</code></li>
+            <li>Меню личного кабинета: <code>app\views\partials\panel_nav.php</code></li>
+            <li>Переиспользуемые блоки и сообщения: <code>app\views\partials\</code></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>HTML страниц и форм</h2>
+        <pre>app\views\pages\
+        home.php               главная
+        tariffs.php            тарифы
+        trainers.php           тренеры
+        contacts.php           контакты и форма сообщения
+        login.php              форма входа
+        register.php           форма регистрации
+        profile.php            профиль, фото и смена пароля
+        receipt.php            квитанция
+        admin\dashboard.php    панель администратора
+        memberships.php        список и управление абонементами
+        sell.php               форма продажи абонемента
+        plans.php              тарифы и форма их редактирования
+        users.php              список пользователей
+        reports.php            отчёты
+        messages.php           сообщения
+        cabinet\dashboard.php  кабинет клиента
+        documents.php          документы и форма загрузки
+        trainer\dashboard.php  кабинет тренера
+        client.php             карточка клиента
+        visits.php             журнал посещений</pre>
+    </section>
+
+    <section>
+        <h2>Как страницы связываются с адресами</h2>
+        <ul>
+            <li>Список URL и контроллеров: <code>app\routes.php</code></li>
+            <li>Обработка запросов и подключение шаблонов: файлы в <code>app\controllers\</code></li>
+            <li>Входная точка сайта: <code>public\index.php</code></li>
+        </ul>
+        <p class="note">Чтобы найти файл в VS Code, нажмите Ctrl+P и введите путь или имя файла, например <code>style.css</code> или <code>login.php</code>.</p>
+    </section>
+</body>
+</html>

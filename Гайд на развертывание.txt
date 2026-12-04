@@ -1,0 +1,27 @@
+УСТАНОВКА И ЗАПУСК В XAMPP
+
+1. Помести папку проекта сюда: C:\xampp\htdocs\
+2. Открой XAMPP Control Panel и запусти Apache и MySQL.
+3. Перейди по адресу http://localhost/phpmyadmin
+4. Создай базу данных aurum_gym с кодировкой utf8mb4_unicode_ci.
+5. Выбери слева базу aurum_gym, открой вкладку «Импорт», выбери файл
+   C:\xampp\htdocs\Aurum-Gym\database\schema.sql и нажми «Импорт» / «Вперёд».
+6. Открой XAMPP Shell и выполни:
+   cd /d C:\xampp\htdocs\Aurum-Gym
+   php database\install.php --demo --admin-pass="СвойПароль123!"
+   Задай свой пароль администратора вместо примера. Установщик создаст тарифы,
+   администратора и демонстрационных клиентов и тренеров.
+7. Открой сайт по ссылке:
+   http://localhost/Aurum-Gym/
+
+Никакие настройки Apache, VirtualHost или hosts менять не нужно.
+Файл index.php в корне папки проекта перенаправляет на public/index.php.
+Если нужен сайт без тестовых пользователей, убери из команды параметр --demo.
+
+Доступ администратора:
+Логин: admin@aurum-gym.local
+Пароль: тот, который задан в команде установки.
+
+Демо-пользователи (если установлено с --demo), пароль Demo#Gym2026:
+trainer@aurum-gym.local
+client@aurum-gym.local
